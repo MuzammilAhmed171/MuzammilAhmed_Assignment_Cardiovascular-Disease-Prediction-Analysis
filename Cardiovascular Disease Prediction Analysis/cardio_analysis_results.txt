@@ -1,0 +1,18 @@
+Cardiovascular Disease Prediction Analysis Results
+==============================================
+
+Accuracy: 0.9850
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.99      0.98      0.98        83
+           1       0.98      0.99      0.99       117
+
+    accuracy                           0.98       200
+   macro avg       0.99      0.98      0.98       200
+weighted avg       0.99      0.98      0.98       200
+
+Confusion Matrix:
+[[ 81   2]
+ [  1 116]]
